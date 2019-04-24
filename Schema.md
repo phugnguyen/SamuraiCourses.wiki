@@ -7,10 +7,9 @@ session_token
 created_at
 updated_at
 
-### `saved_schedules` 
+### `schedules` 
 id
 user_id
-course_id
 created_at
 updated_at
 
@@ -26,8 +25,10 @@ general education requirement?
 created_at
 updated_at
 
-### `scheduled_classes` joins table
-classes belong to many schedules
+### `scheduled_courses` joins table
+courses belong to many schedules
 schedules can have many classes
+course_id
+schedule_id
 created_at
 updated_at
