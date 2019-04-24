@@ -29,3 +29,5 @@ updated_at
 ### `scheduled_classes` joins table
 classes belong to many schedules
 schedules can have many classes
+created_at
+updated_at
