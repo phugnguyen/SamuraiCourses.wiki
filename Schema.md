@@ -8,7 +8,8 @@
 | session_token   | string    | not null, uniq |
 | created_at      | date      | not null       |
 | updated_at      | date      | not null       |
-
+* add index id
+* add index session_token
 ### `schedules` 
 | Name       | Data type | Details        |
 |------------|-----------|----------------|
@@ -16,6 +17,8 @@
 | user_id    | int       | not null       |
 | created_at | date      | not null       |
 | updated_at | date      | not null       |
+* add index user_id
+* add index id
 
 ### `courses`
 | Name            | Data type | Details        |
@@ -30,6 +33,7 @@
 |GE requirement| string|
 |created_at|date|not null|
 |updated_at|date|not null|
+* add index id
 
 
 ### `scheduled_courses` joins table
@@ -40,3 +44,6 @@
 |schedule_id| int | not null|
 | created_at | date      | not null       |
 | updated_at | date      | not null       |
+* add index course_id
+* add index schedule_id
+* add index id
