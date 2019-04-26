@@ -2,3 +2,5 @@ Welcome to the SamuraiCourses wiki!
 
 * [Schema](https://github.com/phugnguyen/SamuraiCourses/wiki/Schema)
 * [Sample State](https://github.com/phugnguyen/SamuraiCourses/wiki/Sample-State)
+* [Backend Routes](https://github.com/phugnguyen/SamuraiCourses/wiki/Backend-Routes)
+* [Front Routes](https://github.com/phugnguyen/SamuraiCourses/wiki/Frontend-Routes)
