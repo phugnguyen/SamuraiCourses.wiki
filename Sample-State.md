@@ -2,11 +2,13 @@
 Sample State
 {
   "entities": {
-    "schedule": {}
+    "schedules": {},
+    "courses": {},
   },
   "ui": {},
   "errors": {},
   "session": {
-    "currentUserId": 25
+    "currentUserId": 25,
+    "username": ""
   }
 }
