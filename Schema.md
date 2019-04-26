@@ -23,7 +23,13 @@
 | id              | int       | not null, uniq |
 | session        | int    | not null |
 |time | string | not null |
-|location| string | 
+|location| string | not null|
+|instructor| string|
+|units| int|
+|enrolled| string|
+|GE requirement| string|
+|created_at|date|not null|
+|updated_at|date|not null|
 
 
 ### `scheduled_courses` joins table
