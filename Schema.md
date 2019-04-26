@@ -1,3 +1,5 @@
+[Home](https://github.com/phugnguyen/SamuraiCourses/wiki)
+
 ### `users`
 | Name            | Data type | Details        |
 |-----------------|-----------|----------------|
