@@ -1,1 +1,1 @@
-Frontend Routes
+[Home](https://github.com/phugnguyen/SamuraiCourses/wiki)
