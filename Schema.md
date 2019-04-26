@@ -1,11 +1,13 @@
 ### `users`
-id 
-username
-email
-password_digest
-session_token
-created_at
-updated_at
+| Name            | Data type | Details        |
+|-----------------|-----------|----------------|
+| id              | int       | not null, uniq |
+| username        | string    | not null, uniq |
+| email           | string    | not null, uniq |
+| password_digest | string    | not null       |
+| session_token   | string    | not null, uniq |
+| created_at      | date      | not null       |
+| updated_at      | date      | not null       |
 
 ### `schedules` 
 id
