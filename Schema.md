@@ -18,16 +18,12 @@
 | updated_at | date      | not null       |
 
 ### `courses`
-id
-session 
-time 
-location 
-instructor 
-units 
-enrolled 
-general education requirement?
-created_at
-updated_at
+| Name            | Data type | Details        |
+|-----------------|-----------|----------------|
+| id              | int       | not null, uniq |
+| session        | int    | not null |
+|time | string | not null |
+
 
 ### `scheduled_courses` joins table
 courses belong to many schedules
