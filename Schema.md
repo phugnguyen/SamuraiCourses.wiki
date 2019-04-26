@@ -23,6 +23,7 @@
 | id              | int       | not null, uniq |
 | session        | int    | not null |
 |time | string | not null |
+|location| string | 
 
 
 ### `scheduled_courses` joins table
