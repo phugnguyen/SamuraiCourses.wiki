@@ -33,9 +33,10 @@
 
 
 ### `scheduled_courses` joins table
-courses belong to many schedules
-schedules can have many classes
-course_id
-schedule_id
-created_at
-updated_at
+| Name       | Data type | Details        |
+|------------|-----------|----------------|
+| id         | int       | not null, uniq |
+| course_id    | int       | not null       |
+|schedule_id| int | not null|
+| created_at | date      | not null       |
+| updated_at | date      | not null       |
