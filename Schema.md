@@ -10,10 +10,12 @@
 | updated_at      | date      | not null       |
 
 ### `schedules` 
-id
-user_id
-created_at
-updated_at
+| Name       | Data type | Details        |
+|------------|-----------|----------------|
+| id         | int       | not null, uniq |
+| user_id    | int       | not null       |
+| created_at | date      | not null       |
+| updated_at | date      | not null       |
 
 ### `courses`
 id
