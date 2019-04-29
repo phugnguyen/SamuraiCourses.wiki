@@ -2,10 +2,10 @@
 
 * / home page or welcome page 
 * /login 
-* * sign in page
+  * sign in page
 * /signup
-* * sign up page
+  * sign up page
 * /planSchedule
-* * schedule generator and picking page
+  * schedule generator and picking page
 * /user/savedSchedules
-* * user's saved_schedules
+  * user's saved_schedules
