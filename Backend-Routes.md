@@ -18,5 +18,4 @@
 * `GET /api/courses/:quarter/:category` - returns all classes within a specific category (like PHILOSOPHY)
 
 ## saved_schedules
-* `GET /api/saved_schedules` - returns all the saved schedules with user_id
 * `POST /api/saved_schedules` - saves a schedule with a user_id
