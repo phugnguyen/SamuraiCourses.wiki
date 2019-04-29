@@ -2,7 +2,7 @@
 
 
 ## Frontend Routes
-* `/` home page or welcome page 
+* `/` - home page or welcome page 
 * `/login ` - log-in page
 * `/signup`- sign-up page
 * `/planSchedule` - schedule generator and save schedule page
