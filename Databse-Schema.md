@@ -32,7 +32,7 @@
 |instructor| string|
 |units| int|
 |enrolled| string|
-|GE requirement| string|
+|ge_requirement| string|
 |parent_course_id| int| foreign key |
 |created_at|date|not null|
 |updated_at|date|not null|
