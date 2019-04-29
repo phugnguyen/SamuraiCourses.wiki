@@ -3,7 +3,7 @@
 ### `users`
 | Name            | Data type | Details        |
 |-----------------|-----------|----------------|
-| id              | int       | primary key, not null, uniq |
+| id              | int       | primary key |
 | username        | string    | not null, uniq |
 | email           | string    | not null, uniq |
 | password_digest | string    | not null       |
@@ -15,7 +15,7 @@
 ### `schedules` 
 | Name       | Data type | Details        |
 |------------|-----------|----------------|
-| id         | int       | primary key, not null, uniq |
+| id         | int       | primary key |
 | user_id    | int       | foreign key, not null       |
 | created_at | date      | not null       |
 | updated_at | date      | not null       |
@@ -25,7 +25,7 @@
 ### `courses`
 | Name            | Data type | Details        |
 |-----------------|-----------|----------------|
-| id              | int       | primary key, not null, uniq |
+| id              | int       | primary key|
 | session        | int    | not null |
 |time | string | not null |
 |location| string | not null|
@@ -43,7 +43,7 @@
 ### `scheduled_courses` joins table
 | Name       | Data type | Details        |
 |------------|-----------|----------------|
-| id         | int       | not null, uniq |
+| id         | int       | primary key|
 | course_id    | int       | foreign key, not null|
 |schedule_id| int | foreign key, not null|
 | created_at | date      | not null       |
