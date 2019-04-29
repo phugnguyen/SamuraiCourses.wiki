@@ -4,9 +4,9 @@
 Sample State
 {
   "entities": {
-    "generated_schedules": {},
+    "generatedSchedules": {},
     "courses": {},
-    "saved_schedules": {}
+    "savedSchedules": {}
   },
   "ui": {},
   "errors": {},
