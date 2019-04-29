@@ -33,9 +33,11 @@
 |units| int|
 |enrolled| string|
 |GE requirement| string|
+|parent_course_id| int| 
 |created_at|date|not null|
 |updated_at|date|not null|
 * add index id
+* add index parent_course_id
 
 
 ### `scheduled_courses` joins table
