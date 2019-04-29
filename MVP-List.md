@@ -8,5 +8,5 @@ SamuraiCourses, a NinjaCourses clone. This is an application used for simulating
 ## 3. Course selection drop-down menu (05/03/2019, 2 days)
 ## 4. Course schedule generator (05/05/2019, 2 days)
 ## 5. Course schedule generator views (05/07/2019, 1 day)
-## 6. Saved_schedule view (05/09/2019, 2 days)
+## 6. Saved_schedule view (05/08/2019, 2 days)
 ## 7. Production README (05/10/2019, 0.5 days)
