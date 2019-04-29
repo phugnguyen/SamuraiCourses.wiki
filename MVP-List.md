@@ -1,5 +1,4 @@
-[Home]
-(https://github.com/phugnguyen/SamuraiCourses/wiki)
+[Home](https://github.com/phugnguyen/SamuraiCourses/wiki)
 List and schedule for completing MVPs
 
 SamuraiCourses, a NinjaCourses clone. This is an application used for simulating schedule conflicts so that a student can have a large selection of courses to choose from in the case that their intended courses are full.
