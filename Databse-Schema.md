@@ -3,7 +3,7 @@
 ### `users`
 | Name            | Data type | Details        |
 |-----------------|-----------|----------------|
-| id              | int       | not null, uniq |
+| id              | int       | primary key, not null, uniq |
 | username        | string    | not null, uniq |
 | email           | string    | not null, uniq |
 | password_digest | string    | not null       |
@@ -15,8 +15,8 @@
 ### `schedules` 
 | Name       | Data type | Details        |
 |------------|-----------|----------------|
-| id         | int       | not null, uniq |
-| user_id    | int       | not null       |
+| id         | int       | primary key, not null, uniq |
+| user_id    | int       | foreign key, not null       |
 | created_at | date      | not null       |
 | updated_at | date      | not null       |
 * add index user_id
@@ -25,7 +25,7 @@
 ### `courses`
 | Name            | Data type | Details        |
 |-----------------|-----------|----------------|
-| id              | int       | not null, uniq |
+| id              | int       | primary key, not null, uniq |
 | session        | int    | not null |
 |time | string | not null |
 |location| string | not null|
@@ -33,7 +33,7 @@
 |units| int|
 |enrolled| string|
 |GE requirement| string|
-|parent_course_id| int| 
+|parent_course_id| int| foreign key |
 |created_at|date|not null|
 |updated_at|date|not null|
 * add index id
@@ -44,8 +44,8 @@
 | Name       | Data type | Details        |
 |------------|-----------|----------------|
 | id         | int       | not null, uniq |
-| course_id    | int       | not null       |
-|schedule_id| int | not null|
+| course_id    | int       | foreign key, not null|
+|schedule_id| int | foreign key, not null|
 | created_at | date      | not null       |
 | updated_at | date      | not null       |
 * add index course_id
