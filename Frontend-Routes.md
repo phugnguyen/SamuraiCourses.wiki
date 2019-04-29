@@ -2,7 +2,7 @@
 
 * `/` home page or welcome page 
 * `/login `
-  * sign in page
+  * log in page
 * `/signup`
   * sign up page
 * `/planSchedule`
