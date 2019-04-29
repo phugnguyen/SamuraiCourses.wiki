@@ -7,7 +7,7 @@
 ### users
 * `GET /api/users` - returns id and username for each User for the User Search feature
 * `POST /api/users` - sign up
-* `GET /api/user/:id` - returns information and saved_schedules of the User
+* `GET /api/users/:id` - returns information and saved_schedules of the User
 
 ### session
 * `POST /api/session` - log in 
