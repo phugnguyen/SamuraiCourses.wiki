@@ -1,11 +1,11 @@
 [Home](https://github.com/phugnguyen/SamuraiCourses/wiki)
 
-* / home page or welcome page 
-* /login 
+* `/` home page or welcome page 
+* `/login `
   * sign in page
-* /signup
+* `/signup`
   * sign up page
-* /planSchedule
+* `/planSchedule`
   * schedule generator and picking page
-* /user/savedSchedules
+* `/user/savedSchedules`
   * user's saved_schedules
