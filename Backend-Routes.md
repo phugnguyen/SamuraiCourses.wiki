@@ -13,9 +13,9 @@
 * `POST /api/session` - log in 
 * `DELETE /api/session` - log out
 
-## courses
+### courses
 * `GET /api/courses/:quarter` - returns all the classes for that quarter
 * `GET /api/courses/:quarter/:category` - returns all classes within a specific category (like PHILOSOPHY)
 
-## saved_schedules
+### saved_schedules
 * `POST /api/saved_schedules` - saves a schedule with a user_id
