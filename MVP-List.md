@@ -8,6 +8,8 @@ SamuraiCourses, a NinjaCourses clone. This is an application used for simulating
 ## 3. Choose school and term (05/03/2019, 2 days)
   * Users are able to select their school along with the term they are trying to plan a schedule for
   * Defaults to most recent term with course data for that school 
+  * Adequate styling
+  * Smooth navigation between pages
 ## 4. Course selection drop-down menu (05/05/2019, 2 days)
   * Users are able to use a search bar that will autofill, guessing what the user is trying to type
   * Two parts, one for course category and one for the course number ( PHIL 3 )
