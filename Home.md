@@ -1,6 +1,6 @@
 Welcome to the SamuraiCourses wiki!
 
-[Live Demo [placeholder]](https://github.com/phugnguyen/SamuraiCourses/wiki/Home/)
+[Live Demo](https://samurai-courses.herokuapp.com)
 
 * [MVP List](https://github.com/phugnguyen/SamuraiCourses/wiki/MVP-List)
 * [Databse Schema](https://github.com/phugnguyen/SamuraiCourses/wiki/Schema)
