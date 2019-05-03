@@ -11,8 +11,8 @@ Sample State
     "terms" : {
       1: "Fall 2018",
       2: "Winter 2019",
-      3: "Spring 2019,
-      4: "Summer 2019
+      3: "Spring 2019",
+      4: "Summer 2019"
       },
     "departments" : {},
     "courses": {},
