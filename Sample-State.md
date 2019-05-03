@@ -4,12 +4,19 @@
 Sample State
 {
   "entities": {
-    "generatedSchedules": {},
+    "schools" : {},
+    "terms" : {},
     "courses": {},
+    "generatedSchedules": {},
     "savedSchedules": {}
+  
   },
-  "ui": {},
-  "errors": {},
+  "ui": {
+    "modal" : null
+  },
+  "errors": {
+    session: {}
+   },
   "session": {
     "currentUserId": 25,
     "username": ""
