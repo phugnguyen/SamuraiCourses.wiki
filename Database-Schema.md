@@ -51,3 +51,11 @@
 * add index course_id
 * add index schedule_id
 * add index id
+
+### `schools`
+| Name       | Data type | Details        |
+|------------|-----------|----------------|
+| id         | int       | primary key|
+| name | string | not null |
+| created_at | date      | not null       |
+| updated_at | date      | not null       |
