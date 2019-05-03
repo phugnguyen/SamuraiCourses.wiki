@@ -16,7 +16,7 @@ Sample State
     "modal" : null
   },
   "errors": {
-    session: {}
+    "session": {}
    },
   "session": {
     "currentUserId": 25,
