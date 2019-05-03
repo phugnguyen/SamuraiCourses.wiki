@@ -6,6 +6,7 @@ Sample State
   "entities": {
     "schools" : {},
     "terms" : {},
+    "departments" : {},
     "courses": {},
     "generatedSchedules": {},
     "savedSchedules": {}
